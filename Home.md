@@ -1,6 +1,6 @@
 [[/images/dang.png|SwordLord DANG!]]
 
-#SwordLord DANG!
+# SwordLord DANG!
 
 SwordLord DANG! (Dainty Animations 'N Gears) is an Open Source Game Framework for the 32blit handheld open game console.
 
@@ -14,4 +14,4 @@ Well we do, with our [Pigs and Kings](https://github.com/swordlordcodingcrew/pig
 You will probably find other ways, but we prefer to keep DANG as a library within our game repository. See DANG as a git submodule below.
 
 ### Export from Tiled
-See tiled_exporter.md.
+See [Tiled Exporter](https://github.com/swordlordcodingcrew/DANG/wiki/tiled_exporter).
