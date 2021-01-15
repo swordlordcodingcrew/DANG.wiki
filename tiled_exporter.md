@@ -2,6 +2,17 @@
 SwordLord DANG! makes use of the Tiled Editor to design levels. These levels can then be exported into a C++ file to be used in your game.
 
 ## How to install
+### Simpler method
+- Create a Project within the Tiled Editor.
+- Define an extension folder within your new project
+- Symlink the blit32_exporter.js into that extension folder. You can do that with a command like that (just make sure to change the paths accordingly)
+
+``` shell
+ln -s ../../libs/DANG/tools/blit32_exporter.js blit32_exporter.js
+```
+- You will now have the Exporter within the Tiled Editor whenever you open your project.
+
+### Complicated alternative
 Get the blit32_exporter.js script from the tools folder, save it on your computer (just git clone this repo). And then symlink this script into the configuration folder so that the Tiled Editor can find the script.
 
 ``` shell
