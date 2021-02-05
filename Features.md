@@ -6,7 +6,7 @@ These features are already built (some as useable draft versions):
 - Generating Asset definitions (gfx.yml) to be used right within the CMake build process of 32blit to generate C++ representations of the graphic information from all (used) Tilesheets.
 - Tweens for (character) animations.
 - Collision detection and reaction.
+- MOD player and SFX.
 
 Planned:
 
-- MOD player and SFX
