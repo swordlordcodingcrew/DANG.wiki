@@ -1,6 +1,7 @@
 # Tiled Project
-
+tbd
 # Layer conventions
+The following types of layer are supported in DANG.
 ## Background (tile) layer
 
 ## Mood layer
@@ -12,5 +13,7 @@
 ## HUD layer (optional)
 
 ## Paths layer (optional)
+
+## Waves layer (optional)
 
 ## Dimensions layer (optional)
