@@ -19,10 +19,11 @@ Endings of name-property of Tiled-layers:
 _Example: property name of layer is **"lvl_1_mood"**. THe layer is exported as a mood-layer._
 
 ## Common export properties for Tiled-layer to DANG-layer
-*z-order*: value corresponds to the index of the layer in reference to the number of layers, beginning at the bottom of the list in Tiled.
-*visible*: True. If false, the layer will not be drawn. The flag can be changed in the code.
+* *z-order*: value corresponds to the index of the layer in reference to the number of layers, beginning at the bottom of the list in Tiled.
+* *visible*: True. If false, the layer will not be drawn. The flag can be changed in the code.
 
 Properties which are not exported:
+
 locked, opacity, tint color, horizontal offset, vertical offset
 
 
