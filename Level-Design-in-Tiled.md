@@ -3,6 +3,7 @@ Most game-design in combination with DANG can be done in [Tiled](https://www.map
 
 # Layer conventions
 The following types of layer are supported in DANG. So as DANG can export the layers according to its type, layer-name convention as follows is used.
+
 Name-property of layers ending with
 * "bg" results in a background tile-layer
 * "mood" -> background object-layer
@@ -16,7 +17,12 @@ Name-property of layers ending with
 _Example: property name of layer is **"lvl_1_mood"**. THe layer is exported as a mood-layer._
 
 ## Background (tile) layer
-tbd 
+### Properties
+Type: Tile Layer
+
+Name: your preferred name, ending with "bg"
+
+Visible: True. If false, the layer will not be drawn. The flag can be changed in the code.
 
 ## Mood layer
 
