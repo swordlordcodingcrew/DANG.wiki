@@ -4,17 +4,21 @@ Most game-design in combination with DANG can be done in [Tiled](https://www.map
 # Layer conventions
 The following types of layer are supported in DANG. So as DANG can export the layers according to its type, layer-name convention as follows is used.
 
-Name-property of layers ending with
-* "bg" results in a background tile-layer
-* "mood" -> background object-layer
-* "obj" -> object-layer used for collision detection
-* "fg -> foreground object-layer
-* "hud" -> HUD
-* "paths" -> Path definitions. This layer is not exported as a layer but into the waypoint-structure of DANG
-* "waves" -> Wave definitions. This layer is not exported as a layer but into the wavepoint-structure of DANG
-* "zones" -> Zone definitions. This layer is not exported as a layer but into the zone-structure of DANG
+Endings of name-property of layers:
+| Ending | Resulting layer         | Resulting structure |
+|--------|-------------------------|---------------------|
+| "bg"   | Background tile-layer   | -                   |
+| "mood" | Background object-layer | -                   |
+| "obj"  | Collision detection object-layr | -           |
+| "fg    | Foreground object-layer | -                   |
+| "hud"  | HUD                     | -                   |
+| "paths" | -                      | Path definitions. Waypoint-structure of DANG |
+| "waves" | -                      | Wave definitions. Wavepoint-structure of DANG |
+| "zones" | -                      | Zone definitions. Zone-structure of DANG |
 
 _Example: property name of layer is **"lvl_1_mood"**. THe layer is exported as a mood-layer._
+
+N.B. The z-order value corresponds to the index of the number of layers, beginning at the bottom of the list in Tiled.
 
 ## Background (tile) layer
 ### Properties
