@@ -28,29 +28,29 @@ locked, opacity, tint color, horizontal offset, vertical offset
 
 
 ## Background (tile) layer
-Type: Tile Layer
+*Type*: Tile Layer
 ### Properties
 
-Name: your preferred name, ending with "bg"
+*Name*: your preferred name, ending with "bg"
 
 
 ## Mood layer
-Type: Object Layer
+*Type*: Object Layer
 
 ## Object layer
-Type: Object Layer
+*Type*: Object Layer
 
 ## Foreground layer (optional)
-Type: Object Layer
+*Type*: Object Layer
 
 ## HUD layer (optional)
-Type: Object Layer
+*Type*: Object Layer
 
 ## Paths layer (optional)
-Type: Object Layer
+*Type*: Object Layer
 
 ## Waves layer (optional)
-Type: Object Layer
+*Type*: Object Layer
 
 ## Dimensions layer (optional)
-Type: Object Layer
+*Type*: Object Layer
